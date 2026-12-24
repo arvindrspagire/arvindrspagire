@@ -30,11 +30,14 @@ Indian monsoon variability, hybrid forecasting and precipitation downscaling.
 ## Skills
 
 **Programming and data:** Python, NumPy, pandas, xarray, SciPy, NetCDF, GRIB,
-Zarr, Linux and Git  
+Zarr, Linux and Git
+
 **Machine learning:** TensorFlow/Keras, PyTorch, JAX, CNN, CNN-LSTM,
-Transformers and diffusion models  
+Transformers and diffusion models
+
 **Weather and climate:** NeuralGCM, NVIDIA CorrDiff, WRF, ECMWF IFS, MMCFS,
-ERA5, IMERG and IMD gridded rainfall  
+ERA5, IMERG and IMD gridded rainfall
+
 **Computing and evaluation:** HPC (PBS, GPU), automated data pipelines,
 forecast verification, HSS, CRPS and RMSE
 
